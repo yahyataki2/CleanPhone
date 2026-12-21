@@ -21,3 +21,6 @@ Le résultat montre combien de fichiers ont été supprimés. Le dernier résult
 - Android Studio
 - WorkManager
 - SharedPreferences
+  
+## Capture d'écran
+![Application CleanPhone](cleanphone.png)
